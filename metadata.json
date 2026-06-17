@@ -1,0 +1,6 @@
+{
+  "name": "Word Craft Alchemy",
+  "description": "単語チップを組み合わせてスキルを生成する、生成AI意味解析ローグライク・ダンジョン・カードバトルゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
